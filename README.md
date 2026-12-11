@@ -91,6 +91,15 @@ An 8-node kubeadm cluster at home that runs **[TT Lab](https://ttlab.hopto.org)*
 | **ai-shorts-generator** | Automated AI shorts video pipeline | Python, Wan2.1/2.2 |
 | **ai-stages-kubevirt** | KubeVirt-based AI training environment | KubeVirt, K8s |
 
+**Duet series** — Small tools for running a stateful service on exactly two on-prem servers that have only Podman or Docker: no third node, no shared storage, no Kubernetes. Nothing fails over by itself; each tool wraps the manual steps and documents what can be lost. Every repository ships the failure scenarios it was tested with and the raw logs (x86_64 and arm64).
+
+| Tool | Service | How the two nodes work | Release |
+|:---|:---|:---|:---|
+| **[pgduet](https://github.com/fjvbn2003/pgduet)** | PostgreSQL 16 | Both nodes writable, two-way logical replication | [v0.1.0](https://github.com/fjvbn2003/pgduet/releases/tag/v0.1.0) |
+| **[mariaduet](https://github.com/fjvbn2003/mariaduet)** | MariaDB 11.8 | Both nodes writable, two-way GTID replication | [v0.1.0](https://github.com/fjvbn2003/mariaduet/releases/tag/v0.1.0) |
+| **[weedduet](https://github.com/fjvbn2003/weedduet)** | SeaweedFS 3.85 | Two independent clusters joined by `filer.sync` | [v0.1.0](https://github.com/fjvbn2003/weedduet/releases/tag/v0.1.0) |
+| **[valkeyduet](https://github.com/fjvbn2003/valkeyduet)** | Valkey 9.2 | One primary and one replica, manual switch, promote and rejoin | [v0.1.0](https://github.com/fjvbn2003/valkeyduet/releases/tag/v0.1.0) |
+
 ### 🌱 Open Source Contributions
 
 I contribute to the cloud-native and AI-infrastructure projects I run in my home lab, and back each change with a reproduction or measurement from a real cluster. Main focus: **KubeVirt**, **Kubeflow** and **CloudNativePG**.
