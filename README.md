@@ -99,16 +99,18 @@ An 8-node kubeadm cluster at home that runs **[TT Lab](https://ttlab.hopto.org)*
 | **[mariaduet](https://github.com/fjvbn2003/mariaduet)** | MariaDB 11.8 | Both nodes writable, two-way GTID replication | [v0.1.0](https://github.com/fjvbn2003/mariaduet/releases/tag/v0.1.0) |
 | **[weedduet](https://github.com/fjvbn2003/weedduet)** | SeaweedFS 3.85 | Two independent clusters joined by `filer.sync` | [v0.1.0](https://github.com/fjvbn2003/weedduet/releases/tag/v0.1.0) |
 | **[valkeyduet](https://github.com/fjvbn2003/valkeyduet)** | Valkey 9.2 | One primary and one replica, manual switch, promote and rejoin | [v0.1.0](https://github.com/fjvbn2003/valkeyduet/releases/tag/v0.1.0) |
+| **[clickduet](https://github.com/fjvbn2003/clickduet)** | ClickHouse 26.8 | Replicated tables, one voting Keeper and one learner, manual promote and rejoin | [v0.1.0](https://github.com/fjvbn2003/clickduet/releases/tag/v0.1.0) |
+| **[etcdduet](https://github.com/fjvbn2003/etcdduet)** | etcd 3.7.4 | One voting member and one learner, planned switch, promote and rejoin | [v0.1.0](https://github.com/fjvbn2003/etcdduet/releases/tag/v0.1.0) |
 
 ### 🌱 Open Source Contributions
 
 I contribute to the cloud-native and AI-infrastructure projects I run in my home lab, and back each change with a reproduction or measurement from a real cluster. Main focus: **KubeVirt**, **Kubeflow** and **CloudNativePG**.
 
-**51 merged** across 37 projects · **72 in review** *(as of December 10, 2026)*
+**62 merged** across 43 projects · **69 in review** *(as of December 17, 2026)*
 
 **Merged**
 
-<details open><summary><b>Virtualization</b> (10)</summary>
+<details open><summary><b>Virtualization</b> (11)</summary>
 
 | Project | PR | Change |
 |:---|:---|:---|
@@ -122,10 +124,11 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 | KubeVirt virt-template | [#137](https://github.com/kubevirt/virt-template/pull/137) | Use `template.kubevirt.io/v1beta1` in README examples |
 | kubernetes-mcp-server | [#1518](https://github.com/containers/kubernetes-mcp-server/pull/1518) | KubeVirt toolset: drop deprecated `spec.running` when setting `runStrategy` |
 | KubeVirt user-guide | [#1052](https://github.com/kubevirt/user-guide/pull/1052) | Explain how the CPU model affects live migration |
+| KubeVirt | [#20302](https://github.com/kubevirt/kubevirt/pull/20302) | Name the existing virtiofs gate in the discontinued feature gate message |
 
 </details>
 
-<details><summary><b>AI / ML infrastructure</b> (16)</summary>
+<details><summary><b>AI / ML infrastructure</b> (24)</summary>
 
 | Project | PR | Change |
 |:---|:---|:---|
@@ -145,6 +148,14 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 | Kubeflow SDK | [#1048](https://github.com/kubeflow/sdk/pull/1048) | Update the MLX fine-tuning notebook link |
 | LMCache | [#7291](https://github.com/LMCache/LMCache/pull/7291) | Add missing spaces in log messages |
 | llm-d router | [#5034](https://github.com/llm-d/llm-d-router/pull/5034) | Use vLLM's current name for the shared-storage KV connector |
+| NVIDIA go-nvlib | [#129](https://github.com/NVIDIA/go-nvlib/pull/129) | nvpci: do not warn when a GPU has no `vfio-dev` directory, and fix logger formatting |
+| AIBrix | [#3844](https://github.com/vllm-project/aibrix/pull/3844) | Use `--kv-events-config` in the KV event sync vLLM examples |
+| llm-d | [#3257](https://github.com/llm-d/llm-d/pull/3257) | Observability: add `_total` to the NIXL counter queries |
+| llm-d async | [#632](https://github.com/llm-d/llm-d-async/pull/632) | Update the link to the Async Processor Operations Guide |
+| llm-d batch gateway | [#860](https://github.com/llm-d/llm-d-batch-gateway/pull/860) | Point processor references at `processor-statefulset.yaml` |
+| Kubeflow manifests | [#3699](https://github.com/kubeflow/community-distribution/pull/3699) | Fix the link to the image scanning script in the README |
+| Kubeflow Notebooks | [#1696](https://github.com/kubeflow/notebooks/pull/1696) | Fix relative links in the development guide |
+| Kubeflow Spark Operator | [#3367](https://github.com/kubeflow/spark-operator/pull/3367) | Chart: use full values paths in the PodMonitor error message |
 
 </details>
 
@@ -165,7 +176,7 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 
 </details>
 
-<details><summary><b>Observability, storage & IaC</b> (15)</summary>
+<details><summary><b>Observability, storage & IaC</b> (17)</summary>
 
 | Project | PR | Change |
 |:---|:---|:---|
@@ -184,18 +195,20 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 | OpenSearch docs | [#13585](https://github.com/opensearch-project/documentation-website/pull/13585) | Fix value name and deployment name in operator configuration |
 | OpenSearch docs | [#13586](https://github.com/opensearch-project/documentation-website/pull/13586) | Fix three request examples that fail as written |
 | SeaweedFS | [#13624](https://github.com/seaweedfs/seaweedfs/pull/13624) | `weed mini`: describe the auto-calculated volume size limit in the flag help |
+| kube-prometheus-stack | [#7708](https://github.com/prometheus-community/helm-charts/pull/7708) | Fix a typo in the kube-scheduler resource relabelings |
+| MAVSDK | [#3269](https://github.com/mavlink/MAVSDK/pull/3269) | Docs: message logging is enabled with `MAVSDK_MESSAGE_DEBUGGING` |
 
 </details>
 
 **In review**
 
-- **Virtualization** — KubeVirt [#19530](https://github.com/kubevirt/kubevirt/pull/19530) [#19889](https://github.com/kubevirt/kubevirt/pull/19889) [#20302](https://github.com/kubevirt/kubevirt/pull/20302) · KubeVirt CDI [#4385](https://github.com/kubevirt/containerized-data-importer/pull/4385) · KubeVirt user-guide [#1045](https://github.com/kubevirt/user-guide/pull/1045) [#1051](https://github.com/kubevirt/user-guide/pull/1051) [#1072](https://github.com/kubevirt/user-guide/pull/1072) [#1073](https://github.com/kubevirt/user-guide/pull/1073) · KubeVirt website [#1054](https://github.com/kubevirt/kubevirt.github.io/pull/1054) [#1063](https://github.com/kubevirt/kubevirt.github.io/pull/1063) · macvtap-cni [#160](https://github.com/kubevirt/macvtap-cni/pull/160) · NVIDIA kubevirt-gpu-device-plugin [#222](https://github.com/NVIDIA/kubevirt-gpu-device-plugin/pull/222) · KubeVirt HCO [#4813](https://github.com/kubevirt/hyperconverged-cluster-operator/pull/4813)
-- **GPU & AI infrastructure** — Kubeflow Trainer [#4356](https://github.com/kubeflow/trainer/pull/4356) · Kubeflow manifests [#3699](https://github.com/kubeflow/community-distribution/pull/3699) · NVIDIA GPU Operator [#3086](https://github.com/NVIDIA/gpu-operator/pull/3086) · NVIDIA k8s-device-plugin [#2104](https://github.com/NVIDIA/k8s-device-plugin/pull/2104) · NVIDIA go-nvlib [#129](https://github.com/NVIDIA/go-nvlib/pull/129) · NVIDIA cloud-native-docs [#524](https://github.com/NVIDIA/cloud-native-docs/pull/524) · DCGM Exporter [#760](https://github.com/NVIDIA/dcgm-exporter/pull/760) · Dynamo [#17386](https://github.com/ai-dynamo/dynamo/pull/17386) [#19696](https://github.com/ai-dynamo/dynamo/pull/19696) [#20321](https://github.com/ai-dynamo/dynamo/pull/20321) [#20328](https://github.com/ai-dynamo/dynamo/pull/20328) [#20330](https://github.com/ai-dynamo/dynamo/pull/20330) · AIPerf [#1804](https://github.com/ai-dynamo/aiperf/pull/1804) · LMCache [#7293](https://github.com/LMCache/LMCache/pull/7293) [#7295](https://github.com/LMCache/LMCache/pull/7295) · SGLang [#56365](https://github.com/sgl-project/sglang/pull/56365) [#56366](https://github.com/sgl-project/sglang/pull/56366) · llm-d [#3257](https://github.com/llm-d/llm-d/pull/3257) · vLLM production-stack [#1147](https://github.com/vllm-project/production-stack/pull/1147) [#1148](https://github.com/vllm-project/production-stack/pull/1148) [#1265](https://github.com/vllm-project/production-stack/pull/1265) · Ollama [#20243](https://github.com/ollama/ollama/pull/20243) · CoreWeave tensorizer [#211](https://github.com/coreweave/tensorizer/pull/211) · NeMo [#16396](https://github.com/NVIDIA-NeMo/Speech/pull/16396) · Kubeflow Notebooks [#1696](https://github.com/kubeflow/notebooks/pull/1696) · Kubeflow Spark Operator [#3367](https://github.com/kubeflow/spark-operator/pull/3367) · llm-d payload processor [#366](https://github.com/llm-d/llm-d-inference-payload-processor/pull/366) · llm-d async [#632](https://github.com/llm-d/llm-d-async/pull/632) · llm-d batch gateway [#860](https://github.com/llm-d/llm-d-batch-gateway/pull/860)
-- **Databases & storage** — CloudNativePG barman-cloud [#1164](https://github.com/cloudnative-pg/plugin-barman-cloud/pull/1164) · RocksDB [#15418](https://github.com/meta/rocksdb/pull/15418) · OpenSearch K8s Operator [#1688](https://github.com/opensearch-project/opensearch-k8s-operator/pull/1688)
+- **Virtualization** — KubeVirt [#19530](https://github.com/kubevirt/kubevirt/pull/19530) [#19889](https://github.com/kubevirt/kubevirt/pull/19889) · KubeVirt CDI [#4385](https://github.com/kubevirt/containerized-data-importer/pull/4385) · KubeVirt user-guide [#1045](https://github.com/kubevirt/user-guide/pull/1045) [#1051](https://github.com/kubevirt/user-guide/pull/1051) [#1072](https://github.com/kubevirt/user-guide/pull/1072) [#1073](https://github.com/kubevirt/user-guide/pull/1073) · KubeVirt website [#1054](https://github.com/kubevirt/kubevirt.github.io/pull/1054) [#1063](https://github.com/kubevirt/kubevirt.github.io/pull/1063) · macvtap-cni [#160](https://github.com/kubevirt/macvtap-cni/pull/160) · NVIDIA kubevirt-gpu-device-plugin [#222](https://github.com/NVIDIA/kubevirt-gpu-device-plugin/pull/222) · KubeVirt HCO [#4813](https://github.com/kubevirt/hyperconverged-cluster-operator/pull/4813)
+- **GPU & AI infrastructure** — Kubeflow Trainer [#4356](https://github.com/kubeflow/trainer/pull/4356) · NVIDIA GPU Operator [#3086](https://github.com/NVIDIA/gpu-operator/pull/3086) · NVIDIA k8s-device-plugin [#2104](https://github.com/NVIDIA/k8s-device-plugin/pull/2104) · NVIDIA cloud-native-docs [#524](https://github.com/NVIDIA/cloud-native-docs/pull/524) · DCGM Exporter [#760](https://github.com/NVIDIA/dcgm-exporter/pull/760) · Dynamo [#17386](https://github.com/ai-dynamo/dynamo/pull/17386) [#19696](https://github.com/ai-dynamo/dynamo/pull/19696) [#20321](https://github.com/ai-dynamo/dynamo/pull/20321) [#20328](https://github.com/ai-dynamo/dynamo/pull/20328) [#20330](https://github.com/ai-dynamo/dynamo/pull/20330) · AIPerf [#1804](https://github.com/ai-dynamo/aiperf/pull/1804) · LMCache [#7293](https://github.com/LMCache/LMCache/pull/7293) [#7295](https://github.com/LMCache/LMCache/pull/7295) · SGLang [#56365](https://github.com/sgl-project/sglang/pull/56365) [#56366](https://github.com/sgl-project/sglang/pull/56366) [#57073](https://github.com/sgl-project/sglang/pull/57073) · vLLM production-stack [#1147](https://github.com/vllm-project/production-stack/pull/1147) [#1148](https://github.com/vllm-project/production-stack/pull/1148) [#1265](https://github.com/vllm-project/production-stack/pull/1265) · Ollama [#20243](https://github.com/ollama/ollama/pull/20243) · CoreWeave tensorizer [#211](https://github.com/coreweave/tensorizer/pull/211) · NeMo [#16396](https://github.com/NVIDIA-NeMo/Speech/pull/16396) · llm-d payload processor [#366](https://github.com/llm-d/llm-d-inference-payload-processor/pull/366)
+- **Databases & storage** — CloudNativePG barman-cloud [#1164](https://github.com/cloudnative-pg/plugin-barman-cloud/pull/1164) · RocksDB [#15418](https://github.com/meta/rocksdb/pull/15418) · OpenSearch K8s Operator [#1688](https://github.com/opensearch-project/opensearch-k8s-operator/pull/1688) · rqlite [#3167](https://github.com/rqlite/rqlite/pull/3167) · litecli [#288](https://github.com/dbcli/litecli/pull/288) · pgspecial [#171](https://github.com/dbcli/pgspecial/pull/171)
 - **Kubernetes, networking & security** — k9s [#4298](https://github.com/derailed/k9s/pull/4298) [#4462](https://github.com/derailed/k9s/pull/4462) · MetalLB [#3213](https://github.com/metallb/metallb/pull/3213) [#3214](https://github.com/metallb/metallb/pull/3214) · Gatekeeper [#4966](https://github.com/open-policy-agent/gatekeeper/pull/4966) · Trivy [#11877](https://github.com/aquasecurity/trivy/pull/11877) · CycloneDX gomod [#814](https://github.com/CycloneDX/cyclonedx-gomod/pull/814) · Harbor Helm [#2423](https://github.com/goharbor/harbor-helm/pull/2423) · k8s-sidecar [#661](https://github.com/kiwigrid/k8s-sidecar/pull/661) · podman-compose [#1585](https://github.com/containers/podman-compose/pull/1585) · alpine/k8s [#100](https://github.com/alpine-docker/k8s/pull/100)
-- **Observability & IaC** — kube-prometheus-stack [#7708](https://github.com/prometheus-community/helm-charts/pull/7708) [#7714](https://github.com/prometheus-community/helm-charts/pull/7714) [#7715](https://github.com/prometheus-community/helm-charts/pull/7715) · Grafana Tempo chart [#898](https://github.com/grafana-community/helm-charts/pull/898) · Ansible docs [#4077](https://github.com/ansible/ansible-documentation/pull/4077) [#4078](https://github.com/ansible/ansible-documentation/pull/4078) · Terraform local provider [#533](https://github.com/hashicorp/terraform-provider-local/pull/533)
+- **Observability & IaC** — kube-prometheus-stack [#7714](https://github.com/prometheus-community/helm-charts/pull/7714) [#7715](https://github.com/prometheus-community/helm-charts/pull/7715) · Grafana Tempo chart [#898](https://github.com/grafana-community/helm-charts/pull/898) · Ansible docs [#4077](https://github.com/ansible/ansible-documentation/pull/4077) [#4078](https://github.com/ansible/ansible-documentation/pull/4078) · Terraform local provider [#533](https://github.com/hashicorp/terraform-provider-local/pull/533)
 - **AI frameworks & apps** — DeepSeek-OCR-2 [#61](https://github.com/deepseek-ai/DeepSeek-OCR-2/pull/61) · Baseten truss-examples [#594](https://github.com/basetenlabs/truss-examples/pull/594) · LlamaIndex [#23548](https://github.com/run-llama/llama_index/pull/23548) · LobeHub [#21026](https://github.com/lobehub/lobehub/pull/21026) · Hermes Agent [#140057](https://github.com/NousResearch/hermes-agent/pull/140057) · catwalk [#676](https://github.com/charmbracelet/catwalk/pull/676) · gptel [#1578](https://github.com/karthink/gptel/pull/1578) · MediaPipe [#6381](https://github.com/google-ai-edge/mediapipe/pull/6381)
-- **Python web & robotics** — PX4 Autopilot [#29291](https://github.com/PX4/PX4-Autopilot/pull/29291)
+- **Python web & robotics** — PX4 Autopilot [#29291](https://github.com/PX4/PX4-Autopilot/pull/29291) [#30317](https://github.com/PX4/PX4-Autopilot/pull/30317) · MuJoCo [#4098](https://github.com/google-deepmind/mujoco/pull/4098)
 
 → [All my open-source pull requests](https://github.com/search?q=is%3Apr+author%3Afjvbn2003+-user%3Afjvbn2003+-org%3Acloudbro-kube-ai+-org%3Akube-ai-dashbaord&type=pullrequests&s=created&o=desc) · how each merged change came about: [Open source contribution log](https://ttlab.hopto.org/blog/oss-contributions-01-seaweedfs-mini-help) on the TT Lab blog *(Korean)*
 
