@@ -106,11 +106,11 @@ An 8-node kubeadm cluster at home that runs **[TT Lab](https://ttlab.hopto.org)*
 
 I contribute to the cloud-native and AI-infrastructure projects I run in my home lab, and back each change with a reproduction or measurement from a real cluster. Main focus: **KubeVirt**, **Kubeflow** and **CloudNativePG**.
 
-**64 merged** across 44 projects · **69 in review** *(as of December 18, 2026)*
+**65 merged** across 44 projects · **68 in review** *(as of December 19, 2026)*
 
 **Merged**
 
-<details open><summary><b>Virtualization</b> (11)</summary>
+<details open><summary><b>Virtualization</b> (12)</summary>
 
 | Project | PR | Change |
 |:---|:---|:---|
@@ -125,6 +125,7 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 | kubernetes-mcp-server | [#1518](https://github.com/containers/kubernetes-mcp-server/pull/1518) | KubeVirt toolset: drop deprecated `spec.running` when setting `runStrategy` |
 | KubeVirt user-guide | [#1052](https://github.com/kubevirt/user-guide/pull/1052) | Explain how the CPU model affects live migration |
 | KubeVirt | [#20302](https://github.com/kubevirt/kubevirt/pull/20302) | Name the existing virtiofs gate in the discontinued feature gate message |
+| KubeVirt user-guide | [#1073](https://github.com/kubevirt/user-guide/pull/1073) | Drop `virtctl` flags that no longer exist |
 
 </details>
 
@@ -204,7 +205,7 @@ I contribute to the cloud-native and AI-infrastructure projects I run in my home
 
 **In review**
 
-- **Virtualization** — KubeVirt [#19530](https://github.com/kubevirt/kubevirt/pull/19530) [#19889](https://github.com/kubevirt/kubevirt/pull/19889) · KubeVirt CDI [#4385](https://github.com/kubevirt/containerized-data-importer/pull/4385) · KubeVirt user-guide [#1045](https://github.com/kubevirt/user-guide/pull/1045) [#1051](https://github.com/kubevirt/user-guide/pull/1051) [#1072](https://github.com/kubevirt/user-guide/pull/1072) [#1073](https://github.com/kubevirt/user-guide/pull/1073) · KubeVirt website [#1054](https://github.com/kubevirt/kubevirt.github.io/pull/1054) [#1063](https://github.com/kubevirt/kubevirt.github.io/pull/1063) · macvtap-cni [#160](https://github.com/kubevirt/macvtap-cni/pull/160) · NVIDIA kubevirt-gpu-device-plugin [#222](https://github.com/NVIDIA/kubevirt-gpu-device-plugin/pull/222) · KubeVirt HCO [#4813](https://github.com/kubevirt/hyperconverged-cluster-operator/pull/4813)
+- **Virtualization** — KubeVirt [#19530](https://github.com/kubevirt/kubevirt/pull/19530) [#19889](https://github.com/kubevirt/kubevirt/pull/19889) · KubeVirt CDI [#4385](https://github.com/kubevirt/containerized-data-importer/pull/4385) · KubeVirt user-guide [#1045](https://github.com/kubevirt/user-guide/pull/1045) [#1051](https://github.com/kubevirt/user-guide/pull/1051) [#1072](https://github.com/kubevirt/user-guide/pull/1072) · KubeVirt website [#1054](https://github.com/kubevirt/kubevirt.github.io/pull/1054) [#1063](https://github.com/kubevirt/kubevirt.github.io/pull/1063) · macvtap-cni [#160](https://github.com/kubevirt/macvtap-cni/pull/160) · NVIDIA kubevirt-gpu-device-plugin [#222](https://github.com/NVIDIA/kubevirt-gpu-device-plugin/pull/222) · KubeVirt HCO [#4813](https://github.com/kubevirt/hyperconverged-cluster-operator/pull/4813)
 - **GPU & AI infrastructure** — Kubeflow Trainer [#4356](https://github.com/kubeflow/trainer/pull/4356) · NVIDIA GPU Operator [#3086](https://github.com/NVIDIA/gpu-operator/pull/3086) · NVIDIA k8s-device-plugin [#2104](https://github.com/NVIDIA/k8s-device-plugin/pull/2104) · NVIDIA cloud-native-docs [#524](https://github.com/NVIDIA/cloud-native-docs/pull/524) · DCGM Exporter [#760](https://github.com/NVIDIA/dcgm-exporter/pull/760) · Dynamo [#17386](https://github.com/ai-dynamo/dynamo/pull/17386) [#19696](https://github.com/ai-dynamo/dynamo/pull/19696) [#20321](https://github.com/ai-dynamo/dynamo/pull/20321) [#20328](https://github.com/ai-dynamo/dynamo/pull/20328) [#20330](https://github.com/ai-dynamo/dynamo/pull/20330) · AIPerf [#1804](https://github.com/ai-dynamo/aiperf/pull/1804) · LMCache [#7295](https://github.com/LMCache/LMCache/pull/7295) · SGLang [#56365](https://github.com/sgl-project/sglang/pull/56365) [#56366](https://github.com/sgl-project/sglang/pull/56366) [#57073](https://github.com/sgl-project/sglang/pull/57073) · vLLM production-stack [#1147](https://github.com/vllm-project/production-stack/pull/1147) [#1148](https://github.com/vllm-project/production-stack/pull/1148) [#1265](https://github.com/vllm-project/production-stack/pull/1265) · Ollama [#20243](https://github.com/ollama/ollama/pull/20243) · CoreWeave tensorizer [#211](https://github.com/coreweave/tensorizer/pull/211) · NeMo [#16396](https://github.com/NVIDIA-NeMo/Speech/pull/16396) · llm-d payload processor [#366](https://github.com/llm-d/llm-d-inference-payload-processor/pull/366)
 - **Databases & storage** — CloudNativePG barman-cloud [#1164](https://github.com/cloudnative-pg/plugin-barman-cloud/pull/1164) · RocksDB [#15418](https://github.com/meta/rocksdb/pull/15418) · OpenSearch K8s Operator [#1688](https://github.com/opensearch-project/opensearch-k8s-operator/pull/1688) · rqlite [#3167](https://github.com/rqlite/rqlite/pull/3167) · litecli [#288](https://github.com/dbcli/litecli/pull/288) · pgspecial [#171](https://github.com/dbcli/pgspecial/pull/171) [#172](https://github.com/dbcli/pgspecial/pull/172)
 - **Kubernetes, networking & security** — k9s [#4298](https://github.com/derailed/k9s/pull/4298) [#4462](https://github.com/derailed/k9s/pull/4462) · MetalLB [#3213](https://github.com/metallb/metallb/pull/3213) [#3214](https://github.com/metallb/metallb/pull/3214) · Gatekeeper [#4966](https://github.com/open-policy-agent/gatekeeper/pull/4966) · Trivy [#11877](https://github.com/aquasecurity/trivy/pull/11877) · CycloneDX gomod [#814](https://github.com/CycloneDX/cyclonedx-gomod/pull/814) · Harbor Helm [#2423](https://github.com/goharbor/harbor-helm/pull/2423) · podman-compose [#1585](https://github.com/containers/podman-compose/pull/1585) · alpine/k8s [#100](https://github.com/alpine-docker/k8s/pull/100)
