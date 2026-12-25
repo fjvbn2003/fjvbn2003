@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 402 758" width="400" height="756" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>What a cut link leaves on two servers</title><desc>Three steps. 1: the app writes to server A and B copies it. 2: the link breaks, A accepts value 2 and B still has value 1. 3: a person stops A and lets B take writes. Value 2 is still only on A.</desc><defs>
+<marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#9198a1"/></marker>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#4493f8"/></marker>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#f85149"/></marker>
+</defs>
+<text x="0" y="20" fill="#f0f6fc" font-size="16" font-weight="600" text-anchor="start">1. Normal</text>
+<text x="0" y="43" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">The app writes to A. B copies.</text>
+<text x="71" y="78" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">app</text>
+<path d="M71 86V126" fill="none" stroke="#4493f8" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="130" width="102" height="72" rx="6" fill="#151b23" stroke="#4493f8" stroke-width="1.5"/>
+<rect x="230" y="130" width="102" height="72" rx="6" fill="#151b23" stroke="#4b535d" stroke-width="1.5"/>
+<text x="71" y="158" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server A</text>
+<text x="281" y="158" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server B</text>
+<text x="71" y="182" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 1</text>
+<text x="281" y="182" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 1</text>
+<path d="M124 166H227" fill="none" stroke="#9198a1" stroke-width="1.8" marker-end="url(#m)"/>
+<text x="0" y="230" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">Both have order 1.</text>
+<text x="0" y="278" fill="#f0f6fc" font-size="16" font-weight="600" text-anchor="start">2. The link breaks</text>
+<text x="0" y="301" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">A still says OK. B is behind.</text>
+<text x="71" y="336" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">app</text>
+<path d="M71 344V384" fill="none" stroke="#4493f8" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="388" width="102" height="72" rx="6" fill="#151b23" stroke="#4493f8" stroke-width="1.5"/>
+<rect x="230" y="388" width="102" height="72" rx="6" fill="#151b23" stroke="#4b535d" stroke-width="1.5"/>
+<text x="71" y="416" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server A</text>
+<text x="281" y="416" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server B</text>
+<text x="71" y="440" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 2</text>
+<text x="281" y="440" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 1</text>
+<path d="M124 424H164.0" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<path d="M188.0 424H228" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<path d="M169.0 417l14 14M183.0 417l-14 14" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<text x="0" y="488" fill="#f85149" font-size="14" font-weight="400" text-anchor="start">Order 2 exists on A only.</text>
+<text x="0" y="536" fill="#f0f6fc" font-size="16" font-weight="600" text-anchor="start">3. A person decides</text>
+<text x="0" y="559" fill="#9198a1" font-size="14" font-weight="400" text-anchor="start">A is stopped, B takes writes.</text>
+<text x="281" y="594" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">app</text>
+<path d="M281 602V642" fill="none" stroke="#4493f8" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="646" width="102" height="72" rx="6" fill="#151b23" stroke="#4b535d" stroke-width="1.5"/>
+<rect x="230" y="646" width="102" height="72" rx="6" fill="#151b23" stroke="#4493f8" stroke-width="1.5"/>
+<text x="71" y="674" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server A</text>
+<text x="281" y="674" fill="#f0f6fc" font-size="15" font-weight="600" text-anchor="middle">Server B</text>
+<text x="71" y="698" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 2</text>
+<text x="281" y="698" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="middle">last order: 1</text>
+<path d="M124 682H164.0" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<path d="M188.0 682H228" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<path d="M169.0 675l14 14M183.0 675l-14 14" fill="none" stroke="#f85149" stroke-width="1.8"/>
+<text x="71" y="634" fill="#9198a1" font-size="14" font-weight="400" text-anchor="middle">stopped</text>
+<text x="0" y="746" fill="#f0f6fc" font-size="14" font-weight="400" text-anchor="start">Order 2 is still on A. Keep its disk.</text>
+</svg>

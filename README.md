@@ -134,6 +134,15 @@ I use Claude Code as a coding assistant and say so in each pull request as the p
 
 Small command-line tools for people who have two servers, Podman or Docker, and no Kubernetes. A person decides when to switch. Each tool documents which writes can be lost, and its repository has the test logs.
 
+This is the case they are for, shown with one server taking writes:
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/two-servers-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/two-servers-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/two-servers-dark.svg">
+  <img src="img/two-servers-light.svg" alt="Three steps. The app writes to server A and B copies it. The link breaks: A accepts order 2 and B still has order 1. A person stops A and lets B take writes. Order 2 is still only on A.">
+</picture>
+
 | Tool | For | What it does |
 |:---|:---|:---|
 | [pgduet](https://github.com/fjvbn2003/pgduet) | PostgreSQL 16 | Both nodes take writes, logical replication in both directions |
@@ -155,12 +164,19 @@ The first six have a v0.1.0 release. [duet-lab](https://github.com/fjvbn2003/due
 
 Eight machines at home run one Kubernetes 1.34 cluster. It serves [TT Lab](https://ttlab.hopto.org), my table tennis site with tournaments, rankings and a scoreboard that follows the ball with a phone camera.
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/home-lab-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="img/home-lab-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="img/home-lab-dark.svg">
+  <img src="img/home-lab-light.svg" alt="A phone browser sends camera frames to the TT Lab web servers on nuc1 and nuc2. They pass them to ball tracking on omen and return the score. A pushed change goes from Gitea to Jenkins, Harbor, Argo CD and the web servers.">
+</picture>
+
 | Nodes | CPU and memory, each | GPU | Used for |
 |:---|:---|:---|:---|
 | cubi01, 02, 03 | 4 vCPU, 15 GiB | | Control plane |
-| nuc1, nuc2 | 22 vCPU, 30 GiB | RTX 4070 Laptop | Web, CI, speech and language models |
-| omen | 24 vCPU, 61 GiB | RTX 3090 | Ball tracking and scoring |
-| loq | 16 vCPU, 14 GiB | RTX 4060 Laptop | Git, registry, training runs |
+| nuc1, nuc2 | 22 vCPU, 30 GiB | RTX 4070 Laptop | Web, database, Git, registry, CI, language models |
+| omen | 24 vCPU, 61 GiB | RTX 3090 | Ball tracking and scoring, database |
+| loq | 16 vCPU, 14 GiB | RTX 4060 Laptop | Model training and experiments |
 | dell | 16 vCPU, 22 GiB | RTX 3060 Laptop | KubeVirt VMs with GPU passthrough |
 
 It runs Cilium, MetalLB, Argo CD, Jenkins, Gitea, Harbor, Keycloak, CloudNativePG, KubeVirt, Kubeflow, Istio, Airflow, Prometheus and Grafana. When it breaks, I write that up on the [blog](https://ttlab.hopto.org/blog).

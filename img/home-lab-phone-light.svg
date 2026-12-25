@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 402 652" width="400" height="650" role="img" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif">
+<title>How the scoreboard and its deployment run on the home cluster</title><desc>A phone browser sends camera frames to the TT Lab web servers, which pass them to ball tracking on omen and return the score. A push goes through Gitea, Jenkins, Harbor and Argo CD to the web servers.</desc><defs>
+<marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#59636e"/></marker>
+<marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#0969da"/></marker>
+<marker id="r" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#cf222e"/></marker>
+</defs>
+<text x="0" y="18" fill="#1f2328" font-size="16" font-weight="600" text-anchor="start">During a match</text>
+<rect x="60" y="34" width="280" height="64" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="200" y="61" fill="#1f2328" font-size="16" font-weight="600" text-anchor="middle">Phone browser</text>
+<text x="200" y="83" fill="#59636e" font-size="15" font-weight="400" text-anchor="middle">camera, scoreboard</text>
+<rect x="60" y="146" width="280" height="64" rx="6" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+<text x="200" y="173" fill="#1f2328" font-size="16" font-weight="600" text-anchor="middle">TT Lab web</text>
+<text x="200" y="195" fill="#59636e" font-size="15" font-weight="400" text-anchor="middle">nuc1, nuc2</text>
+<path d="M170 100V143" fill="none" stroke="#0969da" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="158" y="127" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">frames</text>
+<path d="M230 144V101" fill="none" stroke="#0969da" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="242" y="127" fill="#59636e" font-size="15" font-weight="400" text-anchor="start">score</text>
+<rect x="60" y="258" width="280" height="64" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="200" y="285" fill="#1f2328" font-size="16" font-weight="600" text-anchor="middle">Ball tracking</text>
+<text x="200" y="307" fill="#59636e" font-size="15" font-weight="400" text-anchor="middle">omen, RTX 3090</text>
+<path d="M170 212V255" fill="none" stroke="#0969da" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="158" y="239" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">frames</text>
+<path d="M230 256V213" fill="none" stroke="#0969da" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="242" y="239" fill="#59636e" font-size="15" font-weight="400" text-anchor="start">score</text>
+<text x="0" y="376" fill="#1f2328" font-size="16" font-weight="600" text-anchor="start">When I push a change</text>
+<rect x="60" y="392" width="280" height="36" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="76" y="416" fill="#1f2328" font-size="15" font-weight="600" text-anchor="start">Gitea</text>
+<text x="324" y="416" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">source</text>
+<rect x="60" y="446" width="280" height="36" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="76" y="470" fill="#1f2328" font-size="15" font-weight="600" text-anchor="start">Jenkins</text>
+<text x="324" y="470" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">tests, image</text>
+<path d="M200 429V444" fill="none" stroke="#59636e" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="60" y="500" width="280" height="36" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="76" y="524" fill="#1f2328" font-size="15" font-weight="600" text-anchor="start">Harbor</text>
+<text x="324" y="524" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">registry</text>
+<path d="M200 483V498" fill="none" stroke="#59636e" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="60" y="554" width="280" height="36" rx="6" fill="#f6f8fa" stroke="#afb8c1" stroke-width="1.5"/>
+<text x="76" y="578" fill="#1f2328" font-size="15" font-weight="600" text-anchor="start">Argo CD</text>
+<text x="324" y="578" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">deploys</text>
+<path d="M200 537V552" fill="none" stroke="#59636e" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="60" y="608" width="280" height="36" rx="6" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+<text x="76" y="632" fill="#1f2328" font-size="15" font-weight="600" text-anchor="start">TT Lab web</text>
+<text x="324" y="632" fill="#59636e" font-size="15" font-weight="400" text-anchor="end">new version</text>
+<path d="M200 591V606" fill="none" stroke="#59636e" stroke-width="1.8" marker-end="url(#m)"/>
+</svg>
