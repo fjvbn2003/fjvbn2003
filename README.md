@@ -10,13 +10,14 @@ AI 모델을 고객사 서버와 Kubernetes에 설치하고 운영합니다.
 
 I contribute to the projects I run at home, mainly KubeVirt, Kubeflow and CloudNativePG. The list has bug fixes and documentation fixes.
 
-As of December 26, 2026, 66 pull requests have been merged across 44 projects. ([search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Afjvbn2003+-user%3Afjvbn2003+-org%3Acloudbro-kube-ai+-org%3Akube-ai-dashbaord&type=pullrequests&s=created&o=desc), [how some of them came about](https://ttlab.hopto.org/blog/oss-contributions-01-seaweedfs-mini-help), in Korean)
+As of December 30, 2026, 68 pull requests have been merged across 46 projects. ([search](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Afjvbn2003+-user%3Afjvbn2003+-org%3Acloudbro-kube-ai+-org%3Akube-ai-dashbaord&type=pullrequests&s=created&o=desc), [how some of them came about](https://ttlab.hopto.org/blog/oss-contributions-01-seaweedfs-mini-help), in Korean)
 
 Some of the bugs:
 
 - KubeVirt [#19499](https://github.com/kubevirt/kubevirt/pull/19499): virt-operator made a request that always failed on every reconcile. My cluster had counted 843,995 of them.
 - SeaweedFS [#12259](https://github.com/seaweedfs/seaweedfs/pull/12259): after the leader was cut off, a volume server could take almost a minute to find the new one.
 - SeaweedFS [#14434](https://github.com/seaweedfs/seaweedfs/pull/14434): the `acl` setting for backups to S3 had no effect.
+- redis_exporter [#1254](https://github.com/oliver006/redis_exporter/pull/1254): one missing database in `--check-keys` removed the metrics of all the others.
 - Distribution [#5021](https://github.com/distribution/distribution/pull/5021): a cancelled image upload left a directory that the cleanup never removed.
 - Apache HBase [#5927](https://github.com/apache/hbase/pull/5927): a repeated increment request could fail with `RowTooBigException`.
 
@@ -91,7 +92,7 @@ Some of the bugs:
 
 </details>
 
-<details><summary>Observability, storage and IaC (18)</summary>
+<details><summary>Observability, storage and IaC (20)</summary>
 
 | Project | PR | Change |
 |:---|:---|:---|
@@ -111,6 +112,8 @@ Some of the bugs:
 | OpenSearch docs | [#13586](https://github.com/opensearch-project/documentation-website/pull/13586) | Fix three request examples that fail as written |
 | SeaweedFS | [#13624](https://github.com/seaweedfs/seaweedfs/pull/13624) | `weed mini`: describe the auto-calculated volume size limit in the flag help |
 | SeaweedFS | [#14434](https://github.com/seaweedfs/seaweedfs/pull/14434) | `filer.sync` to S3: send the configured ACL with uploads |
+| Patroni | [#3893](https://github.com/patroni/patroni/pull/3893) | `patroni_wale_restore`: keep the last digits of the backup start LSN |
+| redis_exporter | [#1254](https://github.com/oliver006/redis_exporter/pull/1254) | Keep `--check-keys` results when one database cannot be selected |
 | kube-prometheus-stack | [#7708](https://github.com/prometheus-community/helm-charts/pull/7708) | Fix a typo in the kube-scheduler resource relabelings |
 | MAVSDK | [#3269](https://github.com/mavlink/MAVSDK/pull/3269) | Docs: message logging is enabled with `MAVSDK_MESSAGE_DEBUGGING` |
 
@@ -185,3 +188,4 @@ I also work on [k13d](https://github.com/cloudbro-kube-ai/k13d), a Kubernetes da
 - 고양시 메이커톤 대상, 2018
 - Naver Clova AI-Rush 4th, 2021
 - KLUE 뉴스 토픽 분류 AI 경진대회 27/256
+
