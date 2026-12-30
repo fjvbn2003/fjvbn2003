@@ -1,8 +1,8 @@
 # Youngju Kim
 
-I install and run AI models (LLM, OCR, embedding) on customers' own servers and on Kubernetes. Before that I ran HBase at LINE.
+English | [한국어](README.ko.md)
 
-AI 모델을 고객사 서버와 Kubernetes에 설치하고 운영합니다.
+I install and run AI models (LLM, OCR, embedding) on customers' own servers and on Kubernetes. Before that I ran HBase at LINE.
 
 [TT Lab blog](https://ttlab.hopto.org/blog) · [LinkedIn](https://www.linkedin.com/in/%EC%98%81%EC%A3%BC-%EA%B9%80-2303b8214/) · [Email](mailto:fjvbn2003@gmail.com)
 
